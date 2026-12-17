@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>衡平法務雲｜律師事務所系統範例 - FINCODE</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+body{background:#0a1512;color:#e9f5ef}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#12211c;border-bottom:3px solid #10b981;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-size:22px;font-weight:900} .logo span{color:#10b981}
+nav button{background:none;border:0;color:#e9f5ef;font-size:16px;font-weight:700;padding:8px 14px;cursor:pointer;border-radius:20px}
+nav button.on{background:#10b981;color:#fff}
+main{max-width:1180px;margin:auto;padding:36px 5% 60px}
+.page{display:none} .page.on{display:block;animation:fade .35s} @keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.hero{background:linear-gradient(135deg,#10b981,#d4af37);color:#fff;border-radius:24px;padding:56px 7%;margin-bottom:28px}
+.hero .tag{background:rgba(255,255,255,.22);display:inline-block;padding:5px 14px;border-radius:20px;font-weight:700;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.2;margin-bottom:14px}
+.hero p{font-size:18px;opacity:.95;max-width:680px;line-height:1.7}
+.btn{display:inline-block;background:#fff;color:#10b981;font-weight:900;padding:13px 28px;border-radius:30px;margin-top:24px;cursor:pointer;border:0;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#12211c;border-radius:18px;padding:26px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.card h3{margin-bottom:10px;font-size:19px} .card p{color:#9db8ab;line-height:1.7}
+.kpi{font-size:34px;font-weight:900;color:#10b981} .up{color:#d4af37;font-weight:800}
+h2{font-size:28px;margin:8px 0 20px} .sub{color:#9db8ab;margin-bottom:22px;line-height:1.7}
+table{width:100%;border-collapse:collapse;background:#12211c;border-radius:16px;overflow:hidden}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid rgba(128,128,128,.18)} th{background:#10b981;color:#fff}
+.price{font-size:28px;font-weight:900;color:#10b981;margin:10px 0}
+footer{text-align:center;padding:30px;color:#9db8ab;border-top:1px solid rgba(128,128,128,.2)}
+footer a{color:#10b981;font-weight:800}
+input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(128,128,128,.35);background:#12211c;color:#e9f5ef;margin-bottom:14px;font-size:16px}
+.chartbox{background:#12211c;border-radius:18px;padding:24px;margin-bottom:20px}
+</style></head><body>
+<header><div class="logo">⚖️ 衡平法務雲 <span>LexOffice</span></div>
+<nav>
+<button class="on" onclick="go(this,'home')">首頁</button>
+<button onclick="go(this,'services')">功能服務</button>
+<button onclick="go(this,'dashboard')">儀表板</button>
+<button onclick="go(this,'pricing')">方案價格</button>
+<button onclick="go(this,'contact')">聯絡我們</button>
+</nav></header>
+<main>
+<section class="page on" id="home">
+<div class="hero"><span class="tag">律師事務所專用系統範例</span><h1>案件期限不再漏，工時計費自動化</h1><p>案件進度、開庭提醒、文件管理與工時計費，事務所專業形象與效率兼具。</p>
+<button class="btn" onclick="go(null,'dashboard')">看儀表板範例 →</button></div>
+<div class="grid"><div class="card"><p>進行中案件</p><div class="kpi">148 件</div><div class="up">▲ 6 件</div></div><div class="card"><p>本週開庭</p><div class="kpi">12 庭</div><div class="up">已提醒</div></div><div class="card"><p>計費工時</p><div class="kpi">386 小時</div><div class="up">▲ 9.1%</div></div><div class="card"><p>收款率</p><div class="kpi">91.4%</div><div class="up">▲ 2.3%</div></div></div>
+<h2 style="margin-top:36px">為什麼選擇衡平法務雲？</h2>
+<p class="sub">由 FINCODE 報表管家科技工作室客製開發，成功合作客戶案例 100+。先看演示、再聊需求，快速小工具 NT$5,000 起，付款 30/40/30、7 天驗收。</p>
+<div class="grid"><div class="card"><h3>案件管理系統</h3><p>案件階段、期限警示、承辦分配</p></div><div class="card"><h3>開庭行事曆</h3><p>庭期提醒、衝突檢查</p></div><div class="card"><h3>工時計費自動化</h3><p>計時、帳單產生、收款追蹤</p></div><div class="card"><h3>文件知識庫</h3><p>書狀範本、判決搜尋歸檔</p></div></div>
+</section>
+<section class="page" id="services"><h2>功能服務</h2><p class="sub">律師事務所最需要的功能，一次整合，不用再東拼西湊 Excel。</p><div class="grid"><div class="card"><h3>案件管理系統</h3><p>案件階段、期限警示、承辦分配</p></div><div class="card"><h3>開庭行事曆</h3><p>庭期提醒、衝突檢查</p></div><div class="card"><h3>工時計費自動化</h3><p>計時、帳單產生、收款追蹤</p></div><div class="card"><h3>文件知識庫</h3><p>書狀範本、判決搜尋歸檔</p></div></div></section>
+<section class="page" id="dashboard"><h2>📊 營運儀表板</h2><p class="sub">即時數據範例（示範資料），實際系統可串接您的資料庫、Excel 或 API 自動更新。</p>
+<div class="grid" style="margin-bottom:20px"><div class="card"><p>進行中案件</p><div class="kpi">148 件</div><div class="up">▲ 6 件</div></div><div class="card"><p>本週開庭</p><div class="kpi">12 庭</div><div class="up">已提醒</div></div><div class="card"><p>計費工時</p><div class="kpi">386 小時</div><div class="up">▲ 9.1%</div></div><div class="card"><p>收款率</p><div class="kpi">91.4%</div><div class="up">▲ 2.3%</div></div></div>
+<div class="chartbox"><canvas id="chart" height="110"></canvas></div>
+<table><tr><th>項目</th><th>內容</th><th>狀態</th><th>備註</th></tr><tr><td>民事 112-0841</td><td>損害賠償</td><td>準備書狀中</td><td>期限 3 天</td></tr><tr><td>刑事 113-0217</td><td>詐欺案件</td><td>下週開庭</td><td>已提醒</td></tr><tr><td>家事 113-0093</td><td>離婚調解</td><td>調解中</td><td>待回覆</td></tr><tr><td>商務顧問</td><td>合約審閱</td><td>審閱中</td><td>今日交付</td></tr></table>
+</section>
+<section class="page" id="pricing"><h2>方案價格</h2><p class="sub">價格透明，先免費諮詢再報價，不綁約、不灌水。</p><div class="grid"><div class="card"><h3>期限提醒</h3><div class="price">NT$5,000 起</div><p>自動警示通知</p><button class="btn" style="background:#10b981;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div><div class="card"><h3>事務所儀表板</h3><div class="price">NT$30,000 起</div><p>案件+工時+計費</p><button class="btn" style="background:#10b981;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div><div class="card"><h3>完整法務系統</h3><div class="price">NT$50,000 起</div><p>文件庫整合</p><button class="btn" style="background:#10b981;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div></div></section>
+<section class="page" id="contact"><h2>聯絡我們</h2><p class="sub">想做一套屬於您的律師事務所系統？填表或加 LINE 免費諮詢。</p>
+<div class="card"><input placeholder="您的姓名"><input placeholder="聯絡電話或 Email">
+<select><option>想了解：律師事務所系統</option><option>快速小工具</option><option>部門系統</option><option>完整系統</option></select>
+<textarea rows="4" placeholder="請描述您的需求…"></textarea>
+<button class="btn" style="background:#10b981;color:#fff" onclick="alert('範例表單：正式版會寄到 FINCODE 信箱並存入後台')">送出諮詢</button>
+<p style="margin-top:16px">💬 LINE 官方帳號 @287fhtuv：<a href="https://lin.ee/tNeFsdN">https://lin.ee/tNeFsdN</a><br>🌐 官網：<a href="https://fincodetech.com">fincodetech.com</a></p></div>
+</section>
+</main>
+<footer>⚖️ 衡平法務雲｜律師事務所系統範例，由 <a href="https://fincodetech.com">FINCODE 報表管家科技工作室</a> 設計開發 · <a href="../">← 回十大行業總覽</a></footer>
+<script>
+function go(btn,id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));
+if(btn)btn.classList.add('on');else document.querySelectorAll('nav button').forEach(b=>{if(b.textContent.includes(id==='dashboard'?'儀表板':'首頁'))b.classList.add('on')});
+window.scrollTo({top:0,behavior:'smooth'})}
+new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
+datasets:[{label:'本週新增案件',data:[6, 8, 7, 9, 11, 5, 8],backgroundColor:'#10b981',borderRadius:8,yAxisID:'y'},
+{label:'計費工時',data:[52, 58, 55, 62, 68, 40, 51],type:'line',borderColor:'#d4af37',backgroundColor:'#d4af37',tension:.35,yAxisID:'y1'}]},
+options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}});
+</script></body></html>
