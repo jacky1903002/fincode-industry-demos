@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>力動健身雲｜健身房系統範例 - FINCODE</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+*{box-sizing:border-box;margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+body{background:#120b0b;color:#fdecec}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:0;z-index:10;background:#1e1414;border-bottom:3px solid #ef4444;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+.logo{font-size:22px;font-weight:900} .logo span{color:#ef4444}
+nav button{background:none;border:0;color:#fdecec;font-size:16px;font-weight:700;padding:8px 14px;cursor:pointer;border-radius:20px}
+nav button.on{background:#ef4444;color:#fff}
+main{max-width:1180px;margin:auto;padding:36px 5% 60px}
+.page{display:none} .page.on{display:block;animation:fade .35s} @keyframes fade{from{opacity:0;transform:translateY(8px)}}
+.hero{background:linear-gradient(135deg,#ef4444,#f97316);color:#fff;border-radius:24px;padding:56px 7%;margin-bottom:28px}
+.hero .tag{background:rgba(255,255,255,.22);display:inline-block;padding:5px 14px;border-radius:20px;font-weight:700;margin-bottom:16px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.2;margin-bottom:14px}
+.hero p{font-size:18px;opacity:.95;max-width:680px;line-height:1.7}
+.btn{display:inline-block;background:#fff;color:#ef4444;font-weight:900;padding:13px 28px;border-radius:30px;margin-top:24px;cursor:pointer;border:0;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#1e1414;border-radius:18px;padding:26px;box-shadow:0 6px 24px rgba(0,0,0,.08)}
+.card h3{margin-bottom:10px;font-size:19px} .card p{color:#c4a3a3;line-height:1.7}
+.kpi{font-size:34px;font-weight:900;color:#ef4444} .up{color:#f97316;font-weight:800}
+h2{font-size:28px;margin:8px 0 20px} .sub{color:#c4a3a3;margin-bottom:22px;line-height:1.7}
+table{width:100%;border-collapse:collapse;background:#1e1414;border-radius:16px;overflow:hidden}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid rgba(128,128,128,.18)} th{background:#ef4444;color:#fff}
+.price{font-size:28px;font-weight:900;color:#ef4444;margin:10px 0}
+footer{text-align:center;padding:30px;color:#c4a3a3;border-top:1px solid rgba(128,128,128,.2)}
+footer a{color:#ef4444;font-weight:800}
+input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(128,128,128,.35);background:#1e1414;color:#fdecec;margin-bottom:14px;font-size:16px}
+.chartbox{background:#1e1414;border-radius:18px;padding:24px;margin-bottom:20px}
+</style></head><body>
+<header><div class="logo">💪 力動健身雲 <span>FitPulse</span></div>
+<nav>
+<button class="on" onclick="go(this,'home')">首頁</button>
+<button onclick="go(this,'services')">功能服務</button>
+<button onclick="go(this,'dashboard')">儀表板</button>
+<button onclick="go(this,'pricing')">方案價格</button>
+<button onclick="go(this,'contact')">聯絡我們</button>
+</nav></header>
+<main>
+<section class="page on" id="home">
+<div class="hero"><span class="tag">健身房專用系統範例</span><h1>會員會不會續約，數據先告訴你</h1><p>入場次數、課程預約、教練績效與流失預警，讓健身房留住每一位會員。</p>
+<button class="btn" onclick="go(null,'dashboard')">看儀表板範例 →</button></div>
+<div class="grid"><div class="card"><p>今日入場</p><div class="kpi">486 人</div><div class="up">▲ 10.2%</div></div><div class="card"><p>活躍會員</p><div class="kpi">2,340 人</div><div class="up">▲ 3.4%</div></div><div class="card"><p>課程滿班率</p><div class="kpi">89.5%</div><div class="up">▲ 4.1%</div></div><div class="card"><p>續約率</p><div class="kpi">72.8%</div><div class="up">▲ 2.6%</div></div></div>
+<h2 style="margin-top:36px">為什麼選擇力動健身雲？</h2>
+<p class="sub">由 FINCODE 報表管家科技工作室客製開發，成功合作客戶案例 100+。先看演示、再聊需求，快速小工具 NT$5,000 起，付款 30/40/30、7 天驗收。</p>
+<div class="grid"><div class="card"><h3>會員入場分析</h3><p>尖峰時段、到訪頻率、沉睡會員</p></div><div class="card"><h3>課程預約管理</h3><p>團課預約、候補、教練排班</p></div><div class="card"><h3>流失預警系統</h3><p>低頻會員自動提醒關懷</p></div><div class="card"><h3>教練績效看板</h3><p>私教堂數、續約率、滿意度</p></div></div>
+</section>
+<section class="page" id="services"><h2>功能服務</h2><p class="sub">健身房最需要的功能，一次整合，不用再東拼西湊 Excel。</p><div class="grid"><div class="card"><h3>會員入場分析</h3><p>尖峰時段、到訪頻率、沉睡會員</p></div><div class="card"><h3>課程預約管理</h3><p>團課預約、候補、教練排班</p></div><div class="card"><h3>流失預警系統</h3><p>低頻會員自動提醒關懷</p></div><div class="card"><h3>教練績效看板</h3><p>私教堂數、續約率、滿意度</p></div></div></section>
+<section class="page" id="dashboard"><h2>📊 營運儀表板</h2><p class="sub">即時數據範例（示範資料），實際系統可串接您的資料庫、Excel 或 API 自動更新。</p>
+<div class="grid" style="margin-bottom:20px"><div class="card"><p>今日入場</p><div class="kpi">486 人</div><div class="up">▲ 10.2%</div></div><div class="card"><p>活躍會員</p><div class="kpi">2,340 人</div><div class="up">▲ 3.4%</div></div><div class="card"><p>課程滿班率</p><div class="kpi">89.5%</div><div class="up">▲ 4.1%</div></div><div class="card"><p>續約率</p><div class="kpi">72.8%</div><div class="up">▲ 2.6%</div></div></div>
+<div class="chartbox"><canvas id="chart" height="110"></canvas></div>
+<table><tr><th>項目</th><th>內容</th><th>狀態</th><th>備註</th></tr><tr><td>18:30</td><td>飛輪有氧</td><td>已額滿</td><td>候補 6 人</td></tr><tr><td>19:30</td><td>瑜珈伸展</td><td>剩 3 位</td><td>教練 Amy</td></tr><tr><td>20:30</td><td>拳擊有氧</td><td>剩 8 位</td><td>教練 Ken</td></tr><tr><td>21:30</td><td>核心訓練</td><td>剩 12 位</td><td>教練 Zoe</td></tr></table>
+</section>
+<section class="page" id="pricing"><h2>方案價格</h2><p class="sub">價格透明，先免費諮詢再報價，不綁約、不灌水。</p><div class="grid"><div class="card"><h3>會員報表</h3><div class="price">NT$5,000 起</div><p>到訪自動彙總</p><button class="btn" style="background:#ef4444;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div><div class="card"><h3>健身儀表板</h3><div class="price">NT$30,000 起</div><p>預約+流失預警</p><button class="btn" style="background:#ef4444;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div><div class="card"><h3>連鎖健身系統</h3><div class="price">NT$50,000 起</div><p>多館整合</p><button class="btn" style="background:#ef4444;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div></div></section>
+<section class="page" id="contact"><h2>聯絡我們</h2><p class="sub">想做一套屬於您的健身房系統？填表或加 LINE 免費諮詢。</p>
+<div class="card"><input placeholder="您的姓名"><input placeholder="聯絡電話或 Email">
+<select><option>想了解：健身房系統</option><option>快速小工具</option><option>部門系統</option><option>完整系統</option></select>
+<textarea rows="4" placeholder="請描述您的需求…"></textarea>
+<button class="btn" style="background:#ef4444;color:#fff" onclick="alert('範例表單：正式版會寄到 FINCODE 信箱並存入後台')">送出諮詢</button>
+<p style="margin-top:16px">💬 LINE 官方帳號 @287fhtuv：<a href="https://lin.ee/tNeFsdN">https://lin.ee/tNeFsdN</a><br>🌐 官網：<a href="https://fincodetech.com">fincodetech.com</a></p></div>
+</section>
+</main>
+<footer>💪 力動健身雲｜健身房系統範例，由 <a href="https://fincodetech.com">FINCODE 報表管家科技工作室</a> 設計開發 · <a href="../">← 回十大行業總覽</a></footer>
+<script>
+function go(btn,id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));
+document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));
+if(btn)btn.classList.add('on');else document.querySelectorAll('nav button').forEach(b=>{if(b.textContent.includes(id==='dashboard'?'儀表板':'首頁'))b.classList.add('on')});
+window.scrollTo({top:0,behavior:'smooth'})}
+new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
+datasets:[{label:'本週入場人數',data:[380, 410, 395, 440, 470, 560, 486],backgroundColor:'#ef4444',borderRadius:8,yAxisID:'y'},
+{label:'課程滿班率 %',data:[82, 84, 83, 86, 88, 92, 89.5],type:'line',borderColor:'#f97316',backgroundColor:'#f97316',tension:.35,yAxisID:'y1'}]},
+options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}});
+</script></body></html>
