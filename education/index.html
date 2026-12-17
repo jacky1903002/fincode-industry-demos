@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>啟明教育雲｜教育培訓系統範例 - FINCODE</title>
+<title>啟明教育雲｜教育培訓系統範例 - FINCODE</title><meta name="description" content="教育培訓專用系統：學生學得怎樣，家長老師都看得見。多頁式網站+即時儀表板，FINCODE 客製開發，成功案例100+，NT$5,000起免費諮詢。">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
@@ -29,6 +29,16 @@ footer{text-align:center;padding:30px;color:#64748f;border-top:1px solid rgba(12
 footer a{color:#2563eb;font-weight:800}
 input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(128,128,128,.35);background:#ffffff;color:#1e2a4a;margin-bottom:14px;font-size:16px}
 .chartbox{background:#ffffff;border-radius:18px;padding:24px;margin-bottom:20px}
+.mock{background:rgba(255,255,255,.96);color:#1e293b;border-radius:16px;padding:18px;margin-top:28px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.mockbar{display:flex;gap:6px;align-items:center;margin-bottom:14px} .mockbar span{width:11px;height:11px;border-radius:50%;background:#f87171} .mockbar span:nth-child(2){background:#facc15} .mockbar span:nth-child(3){background:#4ade80} .mockbar b{margin-left:8px}
+.mockgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-bottom:14px}
+.mockgrid div{background:#f1f5f9;border-radius:12px;padding:12px} .mockgrid small{color:#64748b} .mockgrid b{display:block;font-size:20px;color:#2563eb}
+.mockbars{display:flex;align-items:flex-end;gap:8px;height:90px} .mockbars i{flex:1;background:linear-gradient(180deg,#f59e0b,#2563eb);border-radius:6px 6px 0 0;animation:grow 1s}
+@keyframes grow{from{height:0}}
+.trust{margin-top:20px;font-weight:800;line-height:2}
+.pain{border-left:6px solid #ef4444} .solve{margin-top:18px;border-left:6px solid #2563eb;background:linear-gradient(90deg,#ffffff,transparent)}
+.stickycta{position:sticky;bottom:0;background:#2563eb;color:#fff;padding:14px 5%;display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:center;font-weight:900;z-index:9}
+.stickycta a{background:#fff;color:#2563eb;padding:8px 18px;border-radius:24px}
 .layout1 header{border-bottom:0;box-shadow:0 4px 20px rgba(0,0,0,.08)} .layout1 .hero{border-radius:8px;text-align:center} .layout1 .hero p{margin:auto}
 .layout2 .card{border-radius:4px;border-top:5px solid #2563eb} .layout2 .hero{border-radius:0;border-left:10px solid #f59e0b}
 .layout0 .card{border:1px solid rgba(128,128,128,.18)}
@@ -45,8 +55,18 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <main>
 <section class="page on" id="home">
 <div class="hero"><span class="tag">教育培訓專用系統範例</span><h1>學生學得怎樣，家長老師都看得見</h1><p>課程進度、測驗成績、出席與學習弱點分析，讓補習班用數據教學生。</p>
-<button class="btn" onclick="go(null,'dashboard')">看儀表板範例 →</button></div>
+<button class="btn" onclick="go(null,'dashboard')">看儀表板範例 →</button>
+<button class="btn" style="background:transparent;color:#fff;border:2px solid #fff;margin-left:10px" onclick="go(null,'contact')">免費諮詢</button>
+<div class="mock"><div class="mockbar"><span></span><span></span><span></span><b>啟明教育雲 營運總覽</b></div>
+<div class="mockgrid"><div><small>在籍學生</small><b>1,286 人</b></div><div><small>本週出席率</small><b>94.6%</b></div><div><small>測驗平均</small><b>82.4 分</b></div><div><small>試聽轉換率</small><b>38.5%</b></div></div>
+<div class="mockbars"><i style="height:79%"></i><i style="height:82%"></i><i style="height:79%"></i><i style="height:87%"></i><i style="height:90%"></i><i style="height:100%"></i><i style="height:95%"></i></div></div>
+<div class="trust">✅ 成功合作客戶案例 100+　✅ 30/40/30 分期付款　✅ 7 天驗收　✅ 遠端服務全台　✅ 先看演示再決定</div></div>
 <div class="grid"><div class="card"><p>在籍學生</p><div class="kpi">1,286 人</div><div class="up">▲ 4.8%</div></div><div class="card"><p>本週出席率</p><div class="kpi">94.6%</div><div class="up">▲ 1.2%</div></div><div class="card"><p>測驗平均</p><div class="kpi">82.4 分</div><div class="up">▲ 3.6 分</div></div><div class="card"><p>試聽轉換率</p><div class="kpi">38.5%</div><div class="up">▲ 5.1%</div></div></div>
+<h2 style="margin-top:36px">教育培訓老闆最痛的 3 件事</h2><div class="grid">
+<div class="card pain"><h3>😫 資料散落各處</h3><p>Excel、紙本、LINE 群組各一份，月底彙整到半夜，數字還對不起來。</p></div>
+<div class="card pain"><h3>😖 問題太晚發現</h3><p>異常、延遲、成本爆掉，等報表出來已經來不及補救。</p></div>
+<div class="card pain"><h3>😩 關鍵人員綁死</h3><p>只有某個人會做報表，他請假，全公司就停擺。</p></div></div>
+<div class="card solve"><h3>💡 啟明教育雲 一次解決</h3><p>資料自動彙整、異常即時警示、權限分級誰都能接手。老闆打開手機，教育培訓營運狀況一目了然，把時間拿回來做生意。</p></div>
 <h2 style="margin-top:36px">為什麼選擇啟明教育雲？</h2>
 <p class="sub">由 FINCODE 報表管家科技工作室客製開發，成功合作客戶案例 100+。先看演示、再聊需求，快速小工具 NT$5,000 起，付款 30/40/30、7 天驗收。</p>
 <div class="grid"><div class="card"><h3>學習進度追蹤</h3><p>章節完成率、弱點單元分析</p></div><div class="card"><h3>線上測驗系統</h3><p>自動批改、錯題本、成績趨勢</p></div><div class="card"><h3>出席與請假管理</h3><p>點名、請假、家長即時通知</p></div><div class="card"><h3>招生轉換分析</h3><p>試聽到報名漏斗、來源成效</p></div><div class="card"><h3>行動 App / 手機版</h3><p>主管與員工手機隨時查看、即時通知</p></div><div class="card"><h3>權限分級管理</h3><p>老闆、主管、員工看到不同資料</p></div><div class="card"><h3>Excel / API 串接</h3><p>舊資料匯入、與既有系統自動同步</p></div><div class="card"><h3>自動報表寄送</h3><p>日報、週報、月報定時寄到信箱與 LINE</p></div></div>
@@ -80,6 +100,10 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <button class="btn" style="margin:6px" onclick="setRange(0.86,this)">上月</button>
 <span class="up" id="rangeNote">目前顯示：本週</span></div>
 <div class="chartbox"><canvas id="chart" height="110"></canvas></div>
+<div class="grid" style="margin-bottom:20px"><div class="chartbox" style="margin:0"><h3>占比分析</h3><canvas id="chart2" height="180"></canvas></div>
+<div class="card"><h3>🔔 即時警示</h3><p>⚠️ 有 2 個項目接近警戒值，建議今日處理</p><p style="margin-top:10px">✅ 本週目標達成率 94%，表現優於上週</p><p style="margin-top:10px">📈 趨勢向上，預估月底可超標 6%</p>
+<button class="btn" style="background:#2563eb;color:#fff" onclick="exportCSV()">⬇️ 匯出明細 CSV</button>
+<button class="btn" style="margin-left:8px" onclick="window.print()">🖨️ 列印報表</button></div></div>
 <input placeholder="🔍 搜尋下方明細（輸入關鍵字即時篩選）" oninput="filterRows(this.value)">
 <table id="detailTable"><tr><th>項目</th><th>內容</th><th>狀態</th><th>備註</th></tr><tr><td>國三數學 A 班</td><td>二次函數</td><td>測驗平均 86</td><td>出席 96%</td></tr><tr><td>高一英文 B 班</td><td>閱讀測驗</td><td>測驗平均 79</td><td>出席 92%</td></tr><tr><td>國二理化 C 班</td><td>力與運動</td><td>測驗平均 81</td><td>出席 95%</td></tr><tr><td>程式入門班</td><td>Python 迴圈</td><td>作品完成 88%</td><td>出席 98%</td></tr></table>
 </section>
@@ -92,6 +116,8 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <p style="margin-top:16px">💬 LINE 官方帳號 @287fhtuv：<a href="https://lin.ee/tNeFsdN">https://lin.ee/tNeFsdN</a><br>🌐 官網：<a href="https://fincodetech.com">fincodetech.com</a></p></div>
 </section>
 </main>
+<div class="stickycta"><span>想做一套教育培訓系統？先免費聊聊 👉</span>
+<a href="https://lin.ee/tNeFsdN">💬 LINE 免費諮詢</a><a href="https://fincodetech.com">🌐 fincodetech.com</a></div>
 <footer>🎓 啟明教育雲｜教育培訓系統範例，由 <a href="https://fincodetech.com">FINCODE 報表管家科技工作室</a> 設計開發 · <a href="../">← 回十大行業總覽</a></footer>
 <script>
 function go(btn,id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));
@@ -102,6 +128,10 @@ window._chart=new Chart(document.getElementById('chart'),{type:'bar',data:{label
 datasets:[{label:'本週出席人數',data:[980, 1020, 990, 1080, 1120, 1240, 1186],backgroundColor:'#2563eb',borderRadius:8,yAxisID:'y'},
 {label:'測驗平均分',data:[76, 78, 77, 80, 81, 83, 82.4],type:'line',borderColor:'#f59e0b',backgroundColor:'#f59e0b',tension:.35,yAxisID:'y1'}]},
 options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}});
+new Chart(document.getElementById('chart2'),{type:'doughnut',data:{labels:['主要業務','成長業務','其他'],datasets:[{data:[58,27,15],backgroundColor:['#2563eb','#f59e0b','#94a3b8']}]},options:{responsive:true}});
+function exportCSV(){let rows=[...document.querySelectorAll('#detailTable tr')].map(r=>[...r.cells].map(c=>c.textContent).join(',')).join('
+');
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+rows],{type:'text/csv'}));a.download='education-report.csv';a.click()}
 const BASE1=[980, 1020, 990, 1080, 1120, 1240, 1186],BASE2=[76, 78, 77, 80, 81, 83, 82.4];
 function setRange(m,btn){_chart.data.datasets[0].data=BASE1.map(v=>Math.round(v*m*100)/100);
 _chart.data.datasets[1].data=BASE2.map(v=>Math.round(v*(m===1?1:(m>1?1.04:0.96))*100)/100);_chart.update();
