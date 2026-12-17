@@ -124,13 +124,12 @@ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id)
 document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===id));
 window.scrollTo({top:0})}
 window.addEventListener('hashchange',showPage);showPage();
-window._chart=new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
+window._chart=window.Chart?new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
 datasets:[{label:'本週出貨量（箱）',data:[6200, 6800, 6500, 7200, 7900, 8600, 8640],backgroundColor:'#eab308',borderRadius:8,yAxisID:'y'},
 {label:'準時率 %',data:[94, 95, 95, 96, 96, 97, 97.2],type:'line',borderColor:'#22c55e',backgroundColor:'#22c55e',tension:.35,yAxisID:'y1'}]},
-options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}});
-new Chart(document.getElementById('chart2'),{type:'doughnut',data:{labels:['主要業務','成長業務','其他'],datasets:[{data:[58,27,15],backgroundColor:['#eab308','#22c55e','#94a3b8']}]},options:{responsive:true}});
-function exportCSV(){let rows=[...document.querySelectorAll('#detailTable tr')].map(r=>[...r.cells].map(c=>c.textContent).join(',')).join('
-');
+options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}}):null;
+if(window.Chart)new Chart(document.getElementById('chart2'),{type:'doughnut',data:{labels:['主要業務','成長業務','其他'],datasets:[{data:[58,27,15],backgroundColor:['#eab308','#22c55e','#94a3b8']}]},options:{responsive:true}});
+function exportCSV(){let rows=[...document.querySelectorAll('#detailTable tr')].map(r=>[...r.cells].map(c=>c.textContent).join(',')).join('\n');
 let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+rows],{type:'text/csv'}));a.download='logistics-report.csv';a.click()}
 const BASE1=[6200, 6800, 6500, 7200, 7900, 8600, 8640],BASE2=[94, 95, 95, 96, 96, 97, 97.2];
 function setRange(m,btn){_chart.data.datasets[0].data=BASE1.map(v=>Math.round(v*m*100)/100);
