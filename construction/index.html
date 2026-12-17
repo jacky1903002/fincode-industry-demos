@@ -29,12 +29,16 @@ footer{text-align:center;padding:30px;color:#85705c;border-top:1px solid rgba(12
 footer a{color:#b45309;font-weight:800}
 input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(128,128,128,.35);background:#ffffff;color:#33261a;margin-bottom:14px;font-size:16px}
 .chartbox{background:#ffffff;border-radius:18px;padding:24px;margin-bottom:20px}
-</style></head><body>
+.layout1 header{border-bottom:0;box-shadow:0 4px 20px rgba(0,0,0,.08)} .layout1 .hero{border-radius:8px;text-align:center} .layout1 .hero p{margin:auto}
+.layout2 .card{border-radius:4px;border-top:5px solid #b45309} .layout2 .hero{border-radius:0;border-left:10px solid #0ea5e9}
+.layout0 .card{border:1px solid rgba(128,128,128,.18)}
+</style></head><body class="layout2">
 <header><div class="logo">🏗️ 築夢工程雲 <span>BuildPro</span></div>
 <nav>
 <button class="on" onclick="go(this,'home')">首頁</button>
 <button onclick="go(this,'services')">功能服務</button>
 <button onclick="go(this,'dashboard')">儀表板</button>
+<button onclick="go(this,'cases')">成功案例</button>
 <button onclick="go(this,'pricing')">方案價格</button>
 <button onclick="go(this,'contact')">聯絡我們</button>
 </nav></header>
@@ -45,13 +49,39 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <div class="grid"><div class="card"><p>整體進度</p><div class="kpi">68.4%</div><div class="up">超前 2.1%</div></div><div class="card"><p>預算執行率</p><div class="kpi">61.7%</div><div class="up">正常範圍</div></div><div class="card"><p>工安缺失</p><div class="kpi">3 件待改善</div><div class="up">▼ 5 件</div></div><div class="card"><p>今日出工人數</p><div class="kpi">142 人</div><div class="up">▲ 8 人</div></div></div>
 <h2 style="margin-top:36px">為什麼選擇築夢工程雲？</h2>
 <p class="sub">由 FINCODE 報表管家科技工作室客製開發，成功合作客戶案例 100+。先看演示、再聊需求，快速小工具 NT$5,000 起，付款 30/40/30、7 天驗收。</p>
-<div class="grid"><div class="card"><h3>工程進度追蹤</h3><p>里程碑、甘特圖、延遲警示</p></div><div class="card"><h3>工安巡檢系統</h3><p>巡檢表單、缺失改善追蹤</p></div><div class="card"><h3>材料與成本控管</h3><p>用量登記、預算執行率看板</p></div><div class="card"><h3>施工照片回報</h3><p>每日照片自動歸檔成冊</p></div></div>
+<div class="grid"><div class="card"><h3>工程進度追蹤</h3><p>里程碑、甘特圖、延遲警示</p></div><div class="card"><h3>工安巡檢系統</h3><p>巡檢表單、缺失改善追蹤</p></div><div class="card"><h3>材料與成本控管</h3><p>用量登記、預算執行率看板</p></div><div class="card"><h3>施工照片回報</h3><p>每日照片自動歸檔成冊</p></div><div class="card"><h3>行動 App / 手機版</h3><p>主管與員工手機隨時查看、即時通知</p></div><div class="card"><h3>權限分級管理</h3><p>老闆、主管、員工看到不同資料</p></div><div class="card"><h3>Excel / API 串接</h3><p>舊資料匯入、與既有系統自動同步</p></div><div class="card"><h3>自動報表寄送</h3><p>日報、週報、月報定時寄到信箱與 LINE</p></div></div>
 </section>
-<section class="page" id="services"><h2>功能服務</h2><p class="sub">建築工程最需要的功能，一次整合，不用再東拼西湊 Excel。</p><div class="grid"><div class="card"><h3>工程進度追蹤</h3><p>里程碑、甘特圖、延遲警示</p></div><div class="card"><h3>工安巡檢系統</h3><p>巡檢表單、缺失改善追蹤</p></div><div class="card"><h3>材料與成本控管</h3><p>用量登記、預算執行率看板</p></div><div class="card"><h3>施工照片回報</h3><p>每日照片自動歸檔成冊</p></div></div></section>
+<h2 style="margin-top:36px">導入流程</h2><div class="grid">
+<div class="card"><h3>1️⃣ 免費諮詢</h3><p>聊聊建築工程目前最痛的流程與報表問題</p></div>
+<div class="card"><h3>2️⃣ 看演示報價</h3><p>先看範例站與儀表板，確認功能再報價</p></div>
+<div class="card"><h3>3️⃣ 客製開發</h3><p>依您的欄位、流程、權限量身打造</p></div>
+<div class="card"><h3>4️⃣ 上線陪跑</h3><p>7 天驗收、教學文件、後續維護支援</p></div></div>
+<h2 style="margin-top:36px">客戶怎麼說</h2><div class="grid">
+<div class="card"><h3>⭐⭐⭐⭐⭐</h3><p>「以前月底彙整要三天，現在打開儀表板就好，省下的人力直接拿去接單。」</p><p class="up">— 建築工程業者</p></div>
+<div class="card"><h3>⭐⭐⭐⭐⭐</h3><p>「不用換掉原本的 Excel，系統自動串接，員工零學習成本就上手。」</p><p class="up">— 營運主管</p></div>
+<div class="card"><h3>⭐⭐⭐⭐⭐</h3><p>「價格透明、進度看得到，從諮詢到上線都很專業。」</p><p class="up">— 公司負責人</p></div></div>
+</section>
+<section class="page" id="cases"><h2>成功案例</h2><p class="sub">FINCODE 成功合作客戶案例 100+，以下為建築工程導入成效範例。</p><div class="grid">
+<div class="card"><div class="kpi">-72%</div><h3>報表彙整時間</h3><p>人工彙整改自動產生，每月省下 40+ 小時</p></div>
+<div class="card"><div class="kpi">+18%</div><h3>營運效率</h3><p>瓶頸即時警示，主管當天就能調整</p></div>
+<div class="card"><div class="kpi">99.6%</div><h3>資料正確率</h3><p>系統自動檢核，減少人工輸入錯誤</p></div>
+<div class="card"><div class="kpi">7 天</div><h3>快速上線</h3><p>小工具一週交付，邊用邊擴充功能</p></div></div>
+<h2 style="margin-top:32px">常見問題</h2><div class="grid">
+<div class="card"><h3>需要換掉現有系統嗎？</h3><p>不用。可串接 Excel、Google Sheets、既有資料庫或 API，逐步升級。</p></div>
+<div class="card"><h3>員工不會用怎麼辦？</h3><p>介面依角色設計，附教學文件與遠端教學，老闆版只看重點數字。</p></div>
+<div class="card"><h3>資料安全嗎？</h3><p>權限分級、登入驗證、定期備份，訪客與登入者功能嚴格區分。</p></div>
+<div class="card"><h3>可以先做小工具嗎？</h3><p>可以。NT$5,000 起先解決最痛的一張報表，再擴充成完整系統。</p></div></div></section>
+<section class="page" id="services"><h2>功能服務</h2><p class="sub">建築工程最需要的功能，一次整合，不用再東拼西湊 Excel。</p><div class="grid"><div class="card"><h3>工程進度追蹤</h3><p>里程碑、甘特圖、延遲警示</p></div><div class="card"><h3>工安巡檢系統</h3><p>巡檢表單、缺失改善追蹤</p></div><div class="card"><h3>材料與成本控管</h3><p>用量登記、預算執行率看板</p></div><div class="card"><h3>施工照片回報</h3><p>每日照片自動歸檔成冊</p></div><div class="card"><h3>行動 App / 手機版</h3><p>主管與員工手機隨時查看、即時通知</p></div><div class="card"><h3>權限分級管理</h3><p>老闆、主管、員工看到不同資料</p></div><div class="card"><h3>Excel / API 串接</h3><p>舊資料匯入、與既有系統自動同步</p></div><div class="card"><h3>自動報表寄送</h3><p>日報、週報、月報定時寄到信箱與 LINE</p></div></div></section>
 <section class="page" id="dashboard"><h2>📊 營運儀表板</h2><p class="sub">即時數據範例（示範資料），實際系統可串接您的資料庫、Excel 或 API 自動更新。</p>
 <div class="grid" style="margin-bottom:20px"><div class="card"><p>整體進度</p><div class="kpi">68.4%</div><div class="up">超前 2.1%</div></div><div class="card"><p>預算執行率</p><div class="kpi">61.7%</div><div class="up">正常範圍</div></div><div class="card"><p>工安缺失</p><div class="kpi">3 件待改善</div><div class="up">▼ 5 件</div></div><div class="card"><p>今日出工人數</p><div class="kpi">142 人</div><div class="up">▲ 8 人</div></div></div>
+<div class="card" style="margin-bottom:20px"><b>期間切換：</b>
+<button class="btn" style="background:#b45309;color:#fff;margin:6px" onclick="setRange(1,this)">本週</button>
+<button class="btn" style="margin:6px" onclick="setRange(1.18,this)">本月</button>
+<button class="btn" style="margin:6px" onclick="setRange(0.86,this)">上月</button>
+<span class="up" id="rangeNote">目前顯示：本週</span></div>
 <div class="chartbox"><canvas id="chart" height="110"></canvas></div>
-<table><tr><th>項目</th><th>內容</th><th>狀態</th><th>備註</th></tr><tr><td>A 棟結構體</td><td>12F 樓板灌漿</td><td>進行中</td><td>本週完成</td></tr><tr><td>B 棟外牆</td><td>鷹架搭設</td><td>進行中</td><td>下週完成</td></tr><tr><td>地下室</td><td>防水工程</td><td>已完成</td><td>驗收通過</td></tr><tr><td>機電工程</td><td>管線配置</td><td>待進場</td><td>3 天後</td></tr></table>
+<input placeholder="🔍 搜尋下方明細（輸入關鍵字即時篩選）" oninput="filterRows(this.value)">
+<table id="detailTable"><tr><th>項目</th><th>內容</th><th>狀態</th><th>備註</th></tr><tr><td>A 棟結構體</td><td>12F 樓板灌漿</td><td>進行中</td><td>本週完成</td></tr><tr><td>B 棟外牆</td><td>鷹架搭設</td><td>進行中</td><td>下週完成</td></tr><tr><td>地下室</td><td>防水工程</td><td>已完成</td><td>驗收通過</td></tr><tr><td>機電工程</td><td>管線配置</td><td>待進場</td><td>3 天後</td></tr></table>
 </section>
 <section class="page" id="pricing"><h2>方案價格</h2><p class="sub">價格透明，先免費諮詢再報價，不綁約、不灌水。</p><div class="grid"><div class="card"><h3>進度報表</h3><div class="price">NT$5,000 起</div><p>週報自動產生</p><button class="btn" style="background:#b45309;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div><div class="card"><h3>工地儀表板</h3><div class="price">NT$30,000 起</div><p>進度+工安+成本</p><button class="btn" style="background:#b45309;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div><div class="card"><h3>營造全系統</h3><div class="price">NT$50,000 起</div><p>多工地整合</p><button class="btn" style="background:#b45309;color:#fff" onclick="go(null,'contact')">免費諮詢</button></div></div></section>
 <section class="page" id="contact"><h2>聯絡我們</h2><p class="sub">想做一套屬於您的建築工程系統？填表或加 LINE 免費諮詢。</p>
@@ -68,8 +98,14 @@ function go(btn,id){document.querySelectorAll('.page').forEach(p=>p.classList.to
 document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));
 if(btn)btn.classList.add('on');else document.querySelectorAll('nav button').forEach(b=>{if(b.textContent.includes(id==='dashboard'?'儀表板':'首頁'))b.classList.add('on')});
 window.scrollTo({top:0,behavior:'smooth'})}
-new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
+window._chart=new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
 datasets:[{label:'累計進度 %',data:[42, 47, 51, 56, 60, 64, 68.4],backgroundColor:'#b45309',borderRadius:8,yAxisID:'y'},
 {label:'預算執行 %',data:[38, 42, 46, 50, 54, 58, 61.7],type:'line',borderColor:'#0ea5e9',backgroundColor:'#0ea5e9',tension:.35,yAxisID:'y1'}]},
 options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}});
+const BASE1=[42, 47, 51, 56, 60, 64, 68.4],BASE2=[38, 42, 46, 50, 54, 58, 61.7];
+function setRange(m,btn){_chart.data.datasets[0].data=BASE1.map(v=>Math.round(v*m*100)/100);
+_chart.data.datasets[1].data=BASE2.map(v=>Math.round(v*(m===1?1:(m>1?1.04:0.96))*100)/100);_chart.update();
+document.getElementById('rangeNote').textContent='目前顯示：'+btn.textContent}
+function filterRows(q){document.querySelectorAll('#detailTable tr').forEach((r,i)=>{if(i===0)return;
+r.style.display=r.textContent.includes(q)?'':'none'})}
 </script></body></html>
