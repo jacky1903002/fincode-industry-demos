@@ -124,13 +124,12 @@ document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id)
 document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===id));
 window.scrollTo({top:0})}
 window.addEventListener('hashchange',showPage);showPage();
-window._chart=new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
+window._chart=window.Chart?new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
 datasets:[{label:'累計進度 %',data:[42, 47, 51, 56, 60, 64, 68.4],backgroundColor:'#b45309',borderRadius:8,yAxisID:'y'},
 {label:'預算執行 %',data:[38, 42, 46, 50, 54, 58, 61.7],type:'line',borderColor:'#0ea5e9',backgroundColor:'#0ea5e9',tension:.35,yAxisID:'y1'}]},
-options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}});
-new Chart(document.getElementById('chart2'),{type:'doughnut',data:{labels:['主要業務','成長業務','其他'],datasets:[{data:[58,27,15],backgroundColor:['#b45309','#0ea5e9','#94a3b8']}]},options:{responsive:true}});
-function exportCSV(){let rows=[...document.querySelectorAll('#detailTable tr')].map(r=>[...r.cells].map(c=>c.textContent).join(',')).join('
-');
+options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}}):null;
+if(window.Chart)new Chart(document.getElementById('chart2'),{type:'doughnut',data:{labels:['主要業務','成長業務','其他'],datasets:[{data:[58,27,15],backgroundColor:['#b45309','#0ea5e9','#94a3b8']}]},options:{responsive:true}});
+function exportCSV(){let rows=[...document.querySelectorAll('#detailTable tr')].map(r=>[...r.cells].map(c=>c.textContent).join(',')).join('\n');
 let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+rows],{type:'text/csv'}));a.download='construction-report.csv';a.click()}
 const BASE1=[42, 47, 51, 56, 60, 64, 68.4],BASE2=[38, 42, 46, 50, 54, 58, 61.7];
 function setRange(m,btn){_chart.data.datasets[0].data=BASE1.map(v=>Math.round(v*m*100)/100);
