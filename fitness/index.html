@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>力動健身雲｜健身房系統範例 - FINCODE</title>
+<title>力動健身雲｜健身房系統範例 - FINCODE</title><meta name="description" content="健身房專用系統：會員會不會續約，數據先告訴你。多頁式網站+即時儀表板，FINCODE 客製開發，成功案例100+，NT$5,000起免費諮詢。">
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
 *{box-sizing:border-box;margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
@@ -29,6 +29,16 @@ footer{text-align:center;padding:30px;color:#c4a3a3;border-top:1px solid rgba(12
 footer a{color:#ef4444;font-weight:800}
 input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px solid rgba(128,128,128,.35);background:#1e1414;color:#fdecec;margin-bottom:14px;font-size:16px}
 .chartbox{background:#1e1414;border-radius:18px;padding:24px;margin-bottom:20px}
+.mock{background:rgba(255,255,255,.96);color:#1e293b;border-radius:16px;padding:18px;margin-top:28px;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.mockbar{display:flex;gap:6px;align-items:center;margin-bottom:14px} .mockbar span{width:11px;height:11px;border-radius:50%;background:#f87171} .mockbar span:nth-child(2){background:#facc15} .mockbar span:nth-child(3){background:#4ade80} .mockbar b{margin-left:8px}
+.mockgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-bottom:14px}
+.mockgrid div{background:#f1f5f9;border-radius:12px;padding:12px} .mockgrid small{color:#64748b} .mockgrid b{display:block;font-size:20px;color:#ef4444}
+.mockbars{display:flex;align-items:flex-end;gap:8px;height:90px} .mockbars i{flex:1;background:linear-gradient(180deg,#f97316,#ef4444);border-radius:6px 6px 0 0;animation:grow 1s}
+@keyframes grow{from{height:0}}
+.trust{margin-top:20px;font-weight:800;line-height:2}
+.pain{border-left:6px solid #ef4444} .solve{margin-top:18px;border-left:6px solid #ef4444;background:linear-gradient(90deg,#1e1414,transparent)}
+.stickycta{position:sticky;bottom:0;background:#ef4444;color:#fff;padding:14px 5%;display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:center;font-weight:900;z-index:9}
+.stickycta a{background:#fff;color:#ef4444;padding:8px 18px;border-radius:24px}
 .layout1 header{border-bottom:0;box-shadow:0 4px 20px rgba(0,0,0,.08)} .layout1 .hero{border-radius:8px;text-align:center} .layout1 .hero p{margin:auto}
 .layout2 .card{border-radius:4px;border-top:5px solid #ef4444} .layout2 .hero{border-radius:0;border-left:10px solid #f97316}
 .layout0 .card{border:1px solid rgba(128,128,128,.18)}
@@ -45,8 +55,18 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <main>
 <section class="page on" id="home">
 <div class="hero"><span class="tag">健身房專用系統範例</span><h1>會員會不會續約，數據先告訴你</h1><p>入場次數、課程預約、教練績效與流失預警，讓健身房留住每一位會員。</p>
-<button class="btn" onclick="go(null,'dashboard')">看儀表板範例 →</button></div>
+<button class="btn" onclick="go(null,'dashboard')">看儀表板範例 →</button>
+<button class="btn" style="background:transparent;color:#fff;border:2px solid #fff;margin-left:10px" onclick="go(null,'contact')">免費諮詢</button>
+<div class="mock"><div class="mockbar"><span></span><span></span><span></span><b>力動健身雲 營運總覽</b></div>
+<div class="mockgrid"><div><small>今日入場</small><b>486 人</b></div><div><small>活躍會員</small><b>2,340 人</b></div><div><small>課程滿班率</small><b>89.5%</b></div><div><small>續約率</small><b>72.8%</b></div></div>
+<div class="mockbars"><i style="height:67%"></i><i style="height:73%"></i><i style="height:70%"></i><i style="height:78%"></i><i style="height:83%"></i><i style="height:100%"></i><i style="height:86%"></i></div></div>
+<div class="trust">✅ 成功合作客戶案例 100+　✅ 30/40/30 分期付款　✅ 7 天驗收　✅ 遠端服務全台　✅ 先看演示再決定</div></div>
 <div class="grid"><div class="card"><p>今日入場</p><div class="kpi">486 人</div><div class="up">▲ 10.2%</div></div><div class="card"><p>活躍會員</p><div class="kpi">2,340 人</div><div class="up">▲ 3.4%</div></div><div class="card"><p>課程滿班率</p><div class="kpi">89.5%</div><div class="up">▲ 4.1%</div></div><div class="card"><p>續約率</p><div class="kpi">72.8%</div><div class="up">▲ 2.6%</div></div></div>
+<h2 style="margin-top:36px">健身房老闆最痛的 3 件事</h2><div class="grid">
+<div class="card pain"><h3>😫 資料散落各處</h3><p>Excel、紙本、LINE 群組各一份，月底彙整到半夜，數字還對不起來。</p></div>
+<div class="card pain"><h3>😖 問題太晚發現</h3><p>異常、延遲、成本爆掉，等報表出來已經來不及補救。</p></div>
+<div class="card pain"><h3>😩 關鍵人員綁死</h3><p>只有某個人會做報表，他請假，全公司就停擺。</p></div></div>
+<div class="card solve"><h3>💡 力動健身雲 一次解決</h3><p>資料自動彙整、異常即時警示、權限分級誰都能接手。老闆打開手機，健身房營運狀況一目了然，把時間拿回來做生意。</p></div>
 <h2 style="margin-top:36px">為什麼選擇力動健身雲？</h2>
 <p class="sub">由 FINCODE 報表管家科技工作室客製開發，成功合作客戶案例 100+。先看演示、再聊需求，快速小工具 NT$5,000 起，付款 30/40/30、7 天驗收。</p>
 <div class="grid"><div class="card"><h3>會員入場分析</h3><p>尖峰時段、到訪頻率、沉睡會員</p></div><div class="card"><h3>課程預約管理</h3><p>團課預約、候補、教練排班</p></div><div class="card"><h3>流失預警系統</h3><p>低頻會員自動提醒關懷</p></div><div class="card"><h3>教練績效看板</h3><p>私教堂數、續約率、滿意度</p></div><div class="card"><h3>行動 App / 手機版</h3><p>主管與員工手機隨時查看、即時通知</p></div><div class="card"><h3>權限分級管理</h3><p>老闆、主管、員工看到不同資料</p></div><div class="card"><h3>Excel / API 串接</h3><p>舊資料匯入、與既有系統自動同步</p></div><div class="card"><h3>自動報表寄送</h3><p>日報、週報、月報定時寄到信箱與 LINE</p></div></div>
@@ -80,6 +100,10 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <button class="btn" style="margin:6px" onclick="setRange(0.86,this)">上月</button>
 <span class="up" id="rangeNote">目前顯示：本週</span></div>
 <div class="chartbox"><canvas id="chart" height="110"></canvas></div>
+<div class="grid" style="margin-bottom:20px"><div class="chartbox" style="margin:0"><h3>占比分析</h3><canvas id="chart2" height="180"></canvas></div>
+<div class="card"><h3>🔔 即時警示</h3><p>⚠️ 有 2 個項目接近警戒值，建議今日處理</p><p style="margin-top:10px">✅ 本週目標達成率 94%，表現優於上週</p><p style="margin-top:10px">📈 趨勢向上，預估月底可超標 6%</p>
+<button class="btn" style="background:#ef4444;color:#fff" onclick="exportCSV()">⬇️ 匯出明細 CSV</button>
+<button class="btn" style="margin-left:8px" onclick="window.print()">🖨️ 列印報表</button></div></div>
 <input placeholder="🔍 搜尋下方明細（輸入關鍵字即時篩選）" oninput="filterRows(this.value)">
 <table id="detailTable"><tr><th>項目</th><th>內容</th><th>狀態</th><th>備註</th></tr><tr><td>18:30</td><td>飛輪有氧</td><td>已額滿</td><td>候補 6 人</td></tr><tr><td>19:30</td><td>瑜珈伸展</td><td>剩 3 位</td><td>教練 Amy</td></tr><tr><td>20:30</td><td>拳擊有氧</td><td>剩 8 位</td><td>教練 Ken</td></tr><tr><td>21:30</td><td>核心訓練</td><td>剩 12 位</td><td>教練 Zoe</td></tr></table>
 </section>
@@ -92,6 +116,8 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <p style="margin-top:16px">💬 LINE 官方帳號 @287fhtuv：<a href="https://lin.ee/tNeFsdN">https://lin.ee/tNeFsdN</a><br>🌐 官網：<a href="https://fincodetech.com">fincodetech.com</a></p></div>
 </section>
 </main>
+<div class="stickycta"><span>想做一套健身房系統？先免費聊聊 👉</span>
+<a href="https://lin.ee/tNeFsdN">💬 LINE 免費諮詢</a><a href="https://fincodetech.com">🌐 fincodetech.com</a></div>
 <footer>💪 力動健身雲｜健身房系統範例，由 <a href="https://fincodetech.com">FINCODE 報表管家科技工作室</a> 設計開發 · <a href="../">← 回十大行業總覽</a></footer>
 <script>
 function go(btn,id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));
@@ -102,6 +128,10 @@ window._chart=new Chart(document.getElementById('chart'),{type:'bar',data:{label
 datasets:[{label:'本週入場人數',data:[380, 410, 395, 440, 470, 560, 486],backgroundColor:'#ef4444',borderRadius:8,yAxisID:'y'},
 {label:'課程滿班率 %',data:[82, 84, 83, 86, 88, 92, 89.5],type:'line',borderColor:'#f97316',backgroundColor:'#f97316',tension:.35,yAxisID:'y1'}]},
 options:{responsive:true,scales:{y:{position:'left'},y1:{position:'right',grid:{drawOnChartArea:false}}}}});
+new Chart(document.getElementById('chart2'),{type:'doughnut',data:{labels:['主要業務','成長業務','其他'],datasets:[{data:[58,27,15],backgroundColor:['#ef4444','#f97316','#94a3b8']}]},options:{responsive:true}});
+function exportCSV(){let rows=[...document.querySelectorAll('#detailTable tr')].map(r=>[...r.cells].map(c=>c.textContent).join(',')).join('
+');
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['﻿'+rows],{type:'text/csv'}));a.download='fitness-report.csv';a.click()}
 const BASE1=[380, 410, 395, 440, 470, 560, 486],BASE2=[82, 84, 83, 86, 88, 92, 89.5];
 function setRange(m,btn){_chart.data.datasets[0].data=BASE1.map(v=>Math.round(v*m*100)/100);
 _chart.data.datasets[1].data=BASE2.map(v=>Math.round(v*(m===1?1:(m>1?1.04:0.96))*100)/100);_chart.update();
