@@ -8,8 +8,8 @@ body{background:#fff8f1;color:#3a2415}
 a{color:inherit;text-decoration:none}
 header{position:sticky;top:0;z-index:10;background:#ffffff;border-bottom:3px solid #ea580c;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
 .logo{font-size:22px;font-weight:900} .logo span{color:#ea580c}
-nav button{background:none;border:0;color:#3a2415;font-size:16px;font-weight:700;padding:8px 14px;cursor:pointer;border-radius:20px}
-nav button.on{background:#ea580c;color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px}nav a{color:#3a2415;font-size:16px;font-weight:800;padding:9px 16px;border-radius:22px;border:2px solid #ea580c}
+nav a.on{background:#ea580c;color:#fff}
 main{max-width:1180px;margin:auto;padding:36px 5% 60px}
 .page{display:none} .page.on{display:block;animation:fade .35s} @keyframes fade{from{opacity:0;transform:translateY(8px)}}
 .hero{background:linear-gradient(135deg,#ea580c,#facc15);color:#fff;border-radius:24px;padding:56px 7%;margin-bottom:28px}
@@ -45,18 +45,18 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 </style></head><body class="layout2">
 <header><div class="logo">🍜 味來餐飲管家 <span>FoodiePOS Cloud</span></div>
 <nav>
-<button class="on" onclick="go(this,'home')">首頁</button>
-<button onclick="go(this,'services')">功能服務</button>
-<button onclick="go(this,'dashboard')">儀表板</button>
-<button onclick="go(this,'cases')">成功案例</button>
-<button onclick="go(this,'pricing')">方案價格</button>
-<button onclick="go(this,'contact')">聯絡我們</button>
+<a href="#home" data-p="home" class="on">🏠 首頁</a>
+<a href="#services" data-p="services">🧩 功能服務</a>
+<a href="#dashboard" data-p="dashboard">📊 儀表板</a>
+<a href="#cases" data-p="cases">🏆 成功案例</a>
+<a href="#pricing" data-p="pricing">💰 方案價格</a>
+<a href="#contact" data-p="contact">💬 聯絡我們</a>
 </nav></header>
 <main>
 <section class="page on" id="home">
 <div class="hero"><span class="tag">餐飲連鎖專用系統範例</span><h1>哪家店賣最好，老闆一眼看懂</h1><p>多店營收、熱賣品項、食材庫存與尖峰時段分析，開分店不再憑感覺。</p>
-<button class="btn" onclick="go(null,'dashboard')">看儀表板範例 →</button>
-<button class="btn" style="background:transparent;color:#fff;border:2px solid #fff;margin-left:10px" onclick="go(null,'contact')">免費諮詢</button>
+<a class="btn" href="#dashboard">📊 看儀表板範例 →</a>
+<a class="btn" style="background:transparent;color:#fff;border:2px solid #fff;margin-left:10px" href="#contact">💬 免費諮詢</a>
 <div class="mock"><div class="mockbar"><span></span><span></span><span></span><b>味來餐飲管家 營運總覽</b></div>
 <div class="mockgrid"><div><small>今日營收</small><b>NT$284,600</b></div><div><small>來客數</small><b>1,248 人</b></div><div><small>客單價</small><b>NT$228</b></div><div><small>食材成本率</small><b>31.2%</b></div></div>
 <div class="mockbars"><i style="height:61%"></i><i style="height:67%"></i><i style="height:64%"></i><i style="height:73%"></i><i style="height:82%"></i><i style="height:100%"></i><i style="height:82%"></i></div></div>
@@ -70,7 +70,6 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <h2 style="margin-top:36px">為什麼選擇味來餐飲管家？</h2>
 <p class="sub">由 FINCODE 報表管家科技工作室客製開發，成功合作客戶案例 100+。先看演示、再聊需求，快速小工具 NT$5,000 起，付款 30/40/30、7 天驗收。</p>
 <div class="grid"><div class="card"><h3>多店營收儀表板</h3><p>各店日/週/月營收即時比較</p></div><div class="card"><h3>熱賣品項分析</h3><p>品項排行、毛利與套餐搭配</p></div><div class="card"><h3>食材庫存警示</h3><p>低庫存提醒、叫貨建議量</p></div><div class="card"><h3>尖峰人力排班</h3><p>依來客曲線自動建議班表</p></div><div class="card"><h3>行動 App / 手機版</h3><p>主管與員工手機隨時查看、即時通知</p></div><div class="card"><h3>權限分級管理</h3><p>老闆、主管、員工看到不同資料</p></div><div class="card"><h3>Excel / API 串接</h3><p>舊資料匯入、與既有系統自動同步</p></div><div class="card"><h3>自動報表寄送</h3><p>日報、週報、月報定時寄到信箱與 LINE</p></div></div>
-</section>
 <h2 style="margin-top:36px">導入流程</h2><div class="grid">
 <div class="card"><h3>1️⃣ 免費諮詢</h3><p>聊聊餐飲連鎖目前最痛的流程與報表問題</p></div>
 <div class="card"><h3>2️⃣ 看演示報價</h3><p>先看範例站與儀表板，確認功能再報價</p></div>
@@ -120,10 +119,11 @@ input,textarea,select{width:100%;padding:13px;border-radius:12px;border:1px soli
 <a href="https://lin.ee/tNeFsdN">💬 LINE 免費諮詢</a><a href="https://fincodetech.com">🌐 fincodetech.com</a></div>
 <footer>🍜 味來餐飲管家｜餐飲連鎖系統範例，由 <a href="https://fincodetech.com">FINCODE 報表管家科技工作室</a> 設計開發 · <a href="../">← 回十大行業總覽</a></footer>
 <script>
-function go(btn,id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));
-document.querySelectorAll('nav button').forEach(b=>b.classList.remove('on'));
-if(btn)btn.classList.add('on');else document.querySelectorAll('nav button').forEach(b=>{if(b.textContent.includes(id==='dashboard'?'儀表板':'首頁'))b.classList.add('on')});
-window.scrollTo({top:0,behavior:'smooth'})}
+function showPage(){let id=(location.hash||'#home').slice(1);if(!document.getElementById(id))id='home';
+document.querySelectorAll('.page').forEach(p=>p.classList.toggle('on',p.id===id));
+document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.p===id));
+window.scrollTo({top:0})}
+window.addEventListener('hashchange',showPage);showPage();
 window._chart=new Chart(document.getElementById('chart'),{type:'bar',data:{labels:['週一','週二','週三','週四','週五','週六','週日'],
 datasets:[{label:'本週營收（萬元）',data:[21, 23, 22, 25, 28, 34, 28],backgroundColor:'#ea580c',borderRadius:8,yAxisID:'y'},
 {label:'來客數（百人）',data:[9, 10, 9, 11, 12, 15, 12],type:'line',borderColor:'#facc15',backgroundColor:'#facc15',tension:.35,yAxisID:'y1'}]},
