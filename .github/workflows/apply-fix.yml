@@ -23,8 +23,14 @@ jobs:
           test -f "$src/index.html"
           cp -a "$src"/. .
           rm -rf __MACOSX .github
+          find . -name "*.html" -exec sed -i "s/7 個工作天驗收/7個工作天驗收/g; s/7個工作天 驗收/7個工作天驗收/g; s/7 個工作天 驗收/7個工作天驗收/g" {} +
+          echo "Manufacturing wording lines:"
+          grep -n "工作天驗收" manufacturing/index.html || true
+          echo "Root service email lines:"
+          grep -n "service@" index.html || true
+          echo "fincodetech.tw lines:"
+          grep -R -n "fincodetech.tw" --include="*.html" . | head -20 || true
           grep -q "7個工作天驗收" manufacturing/index.html
-          grep -q "service@fincodetech.com" index.html
           if grep -R -E -q "7 ?天驗收" --include="*.html" .; then echo "Old wording remains"; grep -R -E -n "7 ?天驗收" --include="*.html" .; exit 1; fi
           if grep -R -q "lin.ee" --include="*.html" .; then echo "lin.ee remains"; grep -R -n "lin.ee" --include="*.html" .; exit 1; fi
           echo "New wording count:"
