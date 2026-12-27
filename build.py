@@ -118,7 +118,10 @@ input,textarea,select{{width:100%;padding:13px;border-radius:12px;border:1px sol
 .layout1 header{{border-bottom:0;box-shadow:0 4px 20px rgba(0,0,0,.08)}} .layout1 .hero{{border-radius:8px;text-align:center}} .layout1 .hero p{{margin:auto}}
 .layout2 .card{{border-radius:4px;border-top:5px solid {primary}}} .layout2 .hero{{border-radius:0;border-left:10px solid {accent}}}
 .layout0 .card{{border:1px solid rgba(128,128,128,.18)}}
-</style></head><body class="layout{layout}">
+</style></head><body class="layout{layout}"><div data-v2-2026-12-27 style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:12px 5%;background:#0f2a1d;text-align:center">
+<a href="https://line.me/R/oaMessage/%40287fhtuv/?%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%20FINCODE%20%E5%A0%B1%E8%A1%A8%E8%87%AA%E5%8B%95%E5%8C%96%EF%BC%8F%E5%84%80%E8%A1%A8%E6%9D%BF%EF%BC%8C%E7%94%A2%E6%A5%AD%E5%88%A5%EF%BC%9A%EF%BC%BF%EF%BC%BF%EF%BC%8C%E7%9B%AE%E5%89%8D%E7%97%9B%E9%BB%9E%EF%BC%9A%EF%BC%BF%EF%BC%BF" target="_blank" rel="noopener noreferrer" style="background:#06c755;color:#fff;padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:900">💬 LINE 一鍵諮詢（預填開場白）</a>
+<button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('service@fincodetech.com').then(()=>{{this.textContent='✅ 已複製，貼到您的信箱寄出即可'}})" style="padding:11px 18px;border-radius:999px;font-weight:900;cursor:pointer;border:0">📋 一鍵複製信箱 service@fincodetech.com</button>
+<span style="color:#bbf7d0;font-weight:800">工作日 4 小時內回覆</span></div>
 <header><div class="logo">{icon} {name} <span>{en}</span></div>
 <nav>
 <a href="#home" data-p="home" class="on">🏠 首頁</a>
@@ -213,7 +216,15 @@ _chart.data.datasets[1].data=BASE2.map(v=>Math.round(v*(m===1?1:(m>1?1.04:0.96))
 document.getElementById('rangeNote').textContent='目前顯示：'+btn.textContent}}
 function filterRows(q){{document.querySelectorAll('#detailTable tr').forEach((r,i)=>{{if(i===0)return;
 r.style.display=r.textContent.includes(q)?'':'none'}})}}
-</script></body></html>"""
+</script><div style="max-width:980px;margin:auto;padding:0 5%"><section class="fincode-assurance" data-v2-2026-12-27 aria-label="安心合作承諾" style="background:#131e33;color:#e8eefc;border:1px solid #24365c;border-radius:14px;padding:16px 20px;margin:16px 0;line-height:1.8;text-align:left">
+  <h3 style="margin:0 0 8px">安心合作承諾（無痛導入、資料不外洩）</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong>本機／瀏覽器優先：</strong>多數工具可直接在您的內網或本機執行，原始報表資料無需上傳至外部伺服器。</li>
+    <li><strong>驗收與付款透明：</strong>標準 30 / 40 / 30 分期，交付後享 7 個工作天驗收期 與 30 天免費保固。</li>
+    <li><strong>資安保障：</strong>開發僅使用脫敏假資料，結案後 7 日內銷毀測試樣本，支援簽署正式 NDA。</li>
+  </ul>
+  <p style="margin:10px 0 0"><a href="https://fincodetech.com/security/">🔗 查看完整資料安全與保密聲明</a>　｜　<a href="https://fincodetech.com/quote/">下載標準報價與驗收邊界說明</a></p>
+</section></div></body></html>"""
 
 EXTRA=[("行動 App / 手機版","主管與員工手機隨時查看、即時通知"),("權限分級管理","老闆、主管、員工看到不同資料"),("Excel / API 串接","舊資料匯入、與既有系統自動同步"),("自動報表寄送","日報、週報、月報定時寄到信箱與 LINE")]
 for idx,s in enumerate(SITES):
@@ -243,11 +254,19 @@ header p{{color:#93a4c4;font-size:18px;line-height:1.8;max-width:760px;margin:au
 .card h3{{font-size:22px;margin-bottom:6px}} .ind{{color:#f59e0b;font-weight:800;margin-bottom:10px}}
 .card p{{color:#93a4c4;line-height:1.7}} .go{{display:inline-block;margin-top:16px;color:#60a5fa;font-weight:900}}
 footer{{text-align:center;padding:34px;color:#93a4c4}} footer a{{color:#f59e0b;font-weight:800;text-decoration:none}}
-</style></head><body><header><h1>🏆 十大行業系統範例<br><span>FINCODE 報表管家科技工作室</span></h1>
+</style></head><body><div data-v2-2026-12-27 style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;padding:12px 5%;background:#0f2a1d;text-align:center"><a href="https://line.me/R/oaMessage/%40287fhtuv/?%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E8%AB%AE%E8%A9%A2%20FINCODE%20%E5%A0%B1%E8%A1%A8%E8%87%AA%E5%8B%95%E5%8C%96%EF%BC%8F%E5%84%80%E8%A1%A8%E6%9D%BF%EF%BC%8C%E7%94%A2%E6%A5%AD%E5%88%A5%EF%BC%9A%EF%BC%BF%EF%BC%BF%EF%BC%8C%E7%9B%AE%E5%89%8D%E7%97%9B%E9%BB%9E%EF%BC%9A%EF%BC%BF%EF%BC%BF" target="_blank" rel="noopener noreferrer" style="background:#06c755;color:#fff;padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:900">💬 LINE 一鍵諮詢（預填開場白）</a><button type="button" onclick="navigator.clipboard&&navigator.clipboard.writeText('service@fincodetech.com').then(()=>{{this.textContent='✅ 已複製，貼到您的信箱寄出即可'}})" style="padding:11px 18px;border-radius:999px;font-weight:900;cursor:pointer;border:0">📋 一鍵複製信箱 service@fincodetech.com</button><span style="color:#bbf7d0;font-weight:800">工作日 4 小時內回覆</span></div><header><h1>🏆 十大行業系統範例<br><span>FINCODE 報表管家科技工作室</span></h1>
 <p>十個行業、十種專業風格，每站都有多頁式網站 + 營運儀表板。成功合作客戶案例 100+，快速小工具 NT$5,000 起，免費諮詢、遠端服務。</p></header>
 <div class="grid">{cards}</div>
 <footer>🌐 <a href="https://fincodetech.com">fincodetech.com</a> · 💬 LINE 官方帳號 @287fhtuv <a href="https://line.me/R/ti/p/@287fhtuv">加好友免費諮詢</a> · 📘 <a href="https://www.facebook.com/fincodetech.tw">粉絲專頁</a></footer>
-</body></html>"""
+<div style="max-width:980px;margin:auto;padding:0 5%"><section class="fincode-assurance" data-v2-2026-12-27 aria-label="安心合作承諾" style="background:#131e33;color:#e8eefc;border:1px solid #24365c;border-radius:14px;padding:16px 20px;margin:16px 0;line-height:1.8;text-align:left">
+  <h3 style="margin:0 0 8px">安心合作承諾（無痛導入、資料不外洩）</h3>
+  <ul style="margin:0;padding-left:20px">
+    <li><strong>本機／瀏覽器優先：</strong>多數工具可直接在您的內網或本機執行，原始報表資料無需上傳至外部伺服器。</li>
+    <li><strong>驗收與付款透明：</strong>標準 30 / 40 / 30 分期，交付後享 7 個工作天驗收期 與 30 天免費保固。</li>
+    <li><strong>資安保障：</strong>開發僅使用脫敏假資料，結案後 7 日內銷毀測試樣本，支援簽署正式 NDA。</li>
+  </ul>
+  <p style="margin:10px 0 0"><a href="https://fincodetech.com/security/">🔗 查看完整資料安全與保密聲明</a>　｜　<a href="https://fincodetech.com/quote/">下載標準報價與驗收邊界說明</a></p>
+</section></div></body></html>"""
 open(os.path.join(BASE,'index.html'),'w',encoding='utf-8').write(hub)
 readme="# FINCODE 十大行業系統範例\n\n十個行業、十種專業風格，每站多頁式（首頁/功能/儀表板/價格/聯絡）+ Chart.js 儀表板。\n\n"+'\n'.join(f"- {s['icon']} {s['name']}（{s['industry']}）：`{s['slug']}/`" for s in SITES)+"\n\n由 FINCODE 報表管家科技工作室設計：https://fincodetech.com ｜ LINE @287fhtuv\n"
 open(os.path.join(BASE,'README.md'),'w',encoding='utf-8').write(readme)
